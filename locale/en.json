@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Permanent conversation deletion",
+    "description": "Adds \"Delete conversation permanently\" to each conversation's \"...\" menu and right-click menu. Confirming permanently removes the conversation's local messages, logs, search index entries, projection cache, workspace membership, archive and pin state, and associated subagent conversation records. Running work is stopped first, and associated scheduled tasks are removed. Shared attachments, exported files, and copies already uploaded by the Session-log upload feature are not removed. Deletion cannot be undone. Turning this plugin off removes the menu option but does not restore already deleted conversations."
+  }
+}
